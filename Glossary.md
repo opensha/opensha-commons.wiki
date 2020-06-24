@@ -1,5 +1,3 @@
-# OpenSHA Glossary
-
 The following is a list of terms commonly used in OpenSHA and in seismic hazard analysis in general.
 
 ## Table Of Contents
