@@ -12,7 +12,7 @@ This gives all possible [Earthquake Ruptures](Glossary#earthquake-rupture) and t
 
 ### [Intensity Measure Relationship (IMR)](Glossary#intensity-measure-relationship-imr)
 
-This gives the conditional probability that an [IMT](Glossary#intensity-measure-type-imt) will exceed an [IML](Glossary#intensity-measure-level-iml) at a [Site](Glossary#site), given the occurrence of a specified [Earthquake Ruptures](Glossary#earthquake-rupture.
+This gives the conditional probability that an [IMT](Glossary#intensity-measure-type-imt) will exceed an [IML](Glossary#intensity-measure-level-iml) at a [Site](Glossary#site), given the occurrence of a specified [Earthquake Ruptures](Glossary#earthquake-rupture).
 
 ***
 
