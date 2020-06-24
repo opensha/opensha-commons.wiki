@@ -75,7 +75,7 @@ These parameters are computed from a given [Site](#site) and [Earthquake Rupture
 Parameters common to many attenuation relationships that don't fall into the categories above:
 
 -   [Component]((#shaking-component)) (e.g., [Avg. Horizontal](#average-horizontal), [GMRotI50](#average-horizontal-gmroti50), [Vertical](#vertical), [Random Horizontal](#random-horizontal), [Greater of Two Horizontal](#greater-of-two-horizontal))
--   [Standard Deviation Type](#standard-deviation-type) (e.g., [Total](#total), [Inter-Event](#inter-event), [Intra-Event](#intra-event), [Zero](#zero))
+-   [Standard Deviation Type](#standard-deviation) (e.g., [Total](#total), [Inter-Event](#inter-event), [Intra-Event](#intra-event), [Zero](#zero))
 -   [Sigma Truncation Type](#sigma-truncation-type) (e.g., [None](#none), [One-Sided](#one-sided), [Two-Sided](#two-sided))
 -   [Sigma Truncation Level](#sigma-truncation)
 
