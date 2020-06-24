@@ -35,9 +35,9 @@ The following is a list of terms commonly used in OpenSHA and in seismic hazard 
 ## Attenuation Relationship
 *[(top)](#table-of-contents)*
 
-An **Attenuation Relationship** is a type of [Intensity Measure Relationship (IMR)](#intensity-measure-relationship-imr) that assumes the [Intensity Measure Level (IML)](#intensity-measure-level-iml) (or logarithm thereof) is both a scalar and exhibits a Gaussian distribution. The mean and standard deviation of the Gaussian distribution (and exceedance probabilities derived therefrom) are computed from various parameters, the types of which are discussed below. Of course by virtue of being an [Intensity Measure Relationship (IMR)](#intensity-measure-relationship-imr), the mean and standard deviation can also be computed from a given [Site](#site) and [Earthquake Rupture](#earthquake-rupture). Attenuation relationships are sometimes referred to as [Ground Motion Prediction Equations (GMPEs)](#ground-motion-prediction-equations-gmpes). There are no limits on what types of parameters an attenuation-relationship author can choose to make their model depend upon. However, the following gives the various categories these parameters must fall under, as well as a few common examples for each:
+An **Attenuation Relationship** is a type of [Intensity Measure Relationship (IMR)](#intensity-measure-relationship-imr) that assumes the [Intensity Measure Level (IML)](#intensity-measure-level-iml) (or logarithm thereof) is both a scalar and exhibits a Gaussian distribution. The mean and standard deviation of the Gaussian distribution (and exceedance probabilities derived therefrom) are computed from various parameters, the types of which are discussed below. Of course by virtue of being an [Intensity Measure Relationship (IMR)](#intensity-measure-relationship-imr), the mean and standard deviation can also be computed from a given [Site](#site) and [Earthquake Rupture](#earthquake-rupture). Attenuation relationships are sometimes referred to as [Ground Motion Prediction Equations (GMPEs)](#ground-motion-prediction-equation-gmpe). There are no limits on what types of parameters an attenuation-relationship author can choose to make their model depend upon. However, the following gives the various categories these parameters must fall under, as well as a few common examples for each:
 
-### Earthquake Rupture
+### Earthquake Rupture Parameters
 
 
 
@@ -48,7 +48,7 @@ These parameters are obtained or computed from a given [Earthquake Rupture](#ear
 -   Average [Dip](#dip)
 -   [Rupture Top Depth](#rupture-top-depth)
 
-### Site
+### Site Parameters
 
 
 
@@ -74,10 +74,10 @@ These parameters are computed from a given [Site](#site) and [Earthquake Rupture
 
 Parameters common to many attenuation relationships that don't fall into the categories above:
 
--   [Component](#component) [\[e.g., Avg. Horizontal, GMRotI50, Vertical, Random Horizontal, Greater of Two Horizontal\]]{#param-options}
--   [Standard Deviation Type](#standard-deviation-type) [\[e.g., Total, Inter-Event, Intra-Event, Zero\]]{#param-options}
--   [Sigma Truncation Type](#sigma-truncation-type) [\[e.g., None, One-Sided, Two-Sided\]]{#param-options}
--   [Sigma Truncation Level](#sigma-truncation-level)
+-   [Component]((#shaking-component)) (e.g., [Avg. Horizontal](#average-horizontal), [GMRotI50](#average-horizontal-gmroti50), [Vertical](#vertical), [Random Horizontal](#random-horizontal), [Greater of Two Horizontal](#greater-of-two-horizontal))
+-   [Standard Deviation Type](#standard-deviation-type) (e.g., [Total](#total), [Inter-Event](#inter-event), [Intra-Event](#intra-event), [Zero](#zero))
+-   [Sigma Truncation Type](#sigma-truncation-type) (e.g., [None](#none), [One-Sided](#one-sided), [Two-Sided](#two-sided))
+-   [Sigma Truncation Level](#sigma-truncation)
 
 
 
@@ -88,7 +88,7 @@ Parameter values are numeric unless otherwise indicated with options.
 ## Distance
 *[(top)](#table-of-contents)*
 
-In OpenSHA, **Distance** refers to the distance between an [Earthquake Rupture](#earthquake-rupture) and a [Site](#site). However, many [Attenuation Relationships](#attenuation-relationships) use different criteria to define distance. These are the currently supported definitions:
+In OpenSHA, **Distance** refers to the distance between an [Earthquake Rupture](#earthquake-rupture) and a [Site](#site). However, many [Attenuation Relationships](#attenuation-relationship) use different criteria to define distance. These are the currently supported definitions:
 
 ### DistanceRup
 
@@ -109,7 +109,7 @@ The Joyner-Boore distance defined as the shortest distance from a site to the su
 
 
 
-The shortest horizontal distance from a Site to a line defined by extending the *fault trace* (or the top edge of the rupture) to infinity in both directions. Values on the *[hanging-wall](#hanging-wall)* are positive and those on the *[foot-wall](#hanging-wall)* are negative.
+The shortest horizontal distance from a Site to a line defined by extending the *fault trace* (or the top edge of the rupture) to infinity in both directions. Values on the *[hanging-wall](#hanging-wall--foot-wall)* are positive and those on the *[foot-wall](#hanging-wall--foot-wall)* are negative.
 ### (distRup - distJB) / distRup
 
 
@@ -167,7 +167,7 @@ An **Earthquake Rupture** with an associated probability of occurrence. See also
 
 
 
-An **Earthquake Rupture Forecast (ERF)** is one of the two main modeling components in OpenSHA, the other being an [Intensity Measure Relationship (IMR)](#intensity-measure-relationship-imr). An **ERF** gives a forecast of all possible [Earthquake Ruptures](#earthquake-ruptures) as their probability of occurrence over a specified **Time Span**. In OpensSHA, an ERF is given as a list of [Probabilistic Earthquake Sources](#probabilistic-earthquake-sources) and includes information on its region of applicability.
+An **Earthquake Rupture Forecast (ERF)** is one of the two main modeling components in OpenSHA, the other being an [Intensity Measure Relationship (IMR)](#intensity-measure-relationship-imr). An **ERF** gives a forecast of all possible [Earthquake Ruptures](#earthquake-rupture)) as their probability of occurrence over a specified **Time Span**. In OpensSHA, an ERF is given as a list of [Probabilistic Earthquake Sources](#probabilistic-earthquake-source)s) and includes information on its region of applicability.
 
 
 
@@ -182,11 +182,11 @@ Given an earthquake with a specified magnitude and distance from a site of inter
 
 In the context of OpenSHA, a fault is a relatively planar surface or discontinuity in the earth that can accomodate slip that manifests as earthquakes (see [Wikipedia](http://en.wikipedia.org/wiki/Fault_(geology)) for more info on faults). OpenSHA describes fault geometries in several ways:
 
-### [Simple Fault](#simple-fault)
+### [Simple Fault Type](#simple-fault)
 
 
 
-The most common type of fault representation in OpenSHA is that of a [Simple Fault](#simple-fault). A Simple Fault encapsulates the basic information required to define a fault geometry and is one possible basis for [Gridded Surfaces](#gridded-surfaces) such as the [Frankel](#frankel) and [Stirling Fault Surfaces](#stirling-fault-surfaces).
+The most common type of fault representation in OpenSHA is that of a [Simple Fault](#simple-fault). A Simple Fault encapsulates the basic information required to define a fault geometry and is one possible basis for [Gridded Surfaces](#gridded-surface) such as the [Frankel](#frankel-fault-surface) and [Stirling Fault Surfaces](#stirling-fault-surface).
 
 ### Other Fault Types
 
@@ -197,7 +197,7 @@ OpenSHA can accomodate these additional fault types:
 -   Subduction Zones (see the USGS [SLAB](http://earthquake.usgs.gov/research/data/slab/) project)
 -   Listric Faults
 
-These other fault types may also be [gridded](#gridded).
+These other fault types may also be [gridded](#gridded-surface).
 
 ## Frankel Fault Surface
 *[(top)](#table-of-contents)*
@@ -224,7 +224,7 @@ A **Frankel Fault Surface** is one representation of a [Gridded Surface](#gridde
 
 
 
-To facilitate modeling larger earthquakes of various sizes, OpenSHA treats fault and rupture surfaces as gridded surfaces. Gridding makes it easier to both represent arbitrary degrees of surface complexity, and to reference a subset of a larger surface (e.g., for when an [Earthquake Rupture](#earthquake-rupture) occurs on only part of a fault). Depending on the type of [Fault](#fault) being gridded, OpenSHA can accomodate evenly discretized grids (e.g. the fault surface definitions of [Frankel](#frankel) and [Stirling](#stirling)) or approximately uniformely spaced grids (e.g., for subduction zones).\
+To facilitate modeling larger earthquakes of various sizes, OpenSHA treats fault and rupture surfaces as gridded surfaces. Gridding makes it easier to both represent arbitrary degrees of surface complexity, and to reference a subset of a larger surface (e.g., for when an [Earthquake Rupture](#earthquake-rupture) occurs on only part of a fault). Depending on the type of [Fault](#fault) being gridded, OpenSHA can accomodate evenly discretized grids (e.g. the fault surface definitions of [Frankel](#frankel-fault-surface) and [Stirling](#stirling-fault-surface)) or approximately uniformely spaced grids (e.g., for subduction zones).\
 \
 \
 
@@ -245,7 +245,7 @@ For a dipping fault, the **Hanging Wall** is the block positioned over the fault
 
 
 \
-More information related to faults can be found in the [Rupture Surface](#rupture-surface) and [Strike Dip, & Rake](#strike-dip--rake) glossary entries.
+More information related to faults can be found in the [Rupture Surface](#rupture-surface) and [Strike Dip, & Rake](#strike-dip--rake-focal-mechanism) glossary entries.
 
 ## Hazard Data
 *[(top)](#table-of-contents)*
@@ -309,7 +309,7 @@ An **Intensity Measure Relationship (IMR)** is one of the two main modeling comp
 
 
 
-Note that no presumptions are made with respect to how probabilities are computed, leaving the possibility of using full waveform modeling from first principles of physics. At present most IMRs implemented in OpenSHA constitute empirical [Attenuation Relationships](#attenuation-relationships), although waveform modeling is being implemented in collaboration with the [SCEC CyberShake](http://scec.usc.edu/research/cme/groups/cybershake) project. See the figure at right for information on other potential types of IMRs.
+Note that no presumptions are made with respect to how probabilities are computed, leaving the possibility of using full waveform modeling from first principles of physics. At present most IMRs implemented in OpenSHA constitute empirical [Attenuation Relationships](#attenuation-relationship), although waveform modeling is being implemented in collaboration with the [SCEC CyberShake](http://scec.usc.edu/research/cme/groups/cybershake) project. See the figure at right for information on other potential types of IMRs.
 
 
 
@@ -427,7 +427,7 @@ A magnitude-scaling relationship gives mean Magnitude as a function of rupture *
 ## NGA Models
 *[(top)](#table-of-contents)*
 
-These are the [Attenuation Relationships](#attenuation-relationships) developed as part of the [PEER "Next Generation Attenuation" (NGA)](http://peer.berkeley.edu/lifelines/nga.html) project.
+These are the [Attenuation Relationships](#attenuation-relationship) developed as part of the [PEER "Next Generation Attenuation" (NGA)](http://peer.berkeley.edu/lifelines/nga.html) project.
 
 ### Available Models
 
@@ -454,7 +454,7 @@ To provide independent verification of OpenSHA's implementations of the NGA mode
 -   **V~s~30** - [V~s~30](#vs30) (m/sec)
 -   **Zsed** - [Depth 1.0 km/sec](#depth-10-kmsec) or [Depth 2.5 km/sec](#depth-25-kmsec) depending on the model (km)
 
-*(note that not all the above are used by each NGA model)* The columns that follow represent the mean or natural-log standard deviation for various spectral periods, [SA](#sa) (g), plus [PGA](#pga) (g) and [PGV](#pgv) (cm/s). There are 30 separate files for testing: different NGA models, different focal mechanisms, mean versus standard deviation (sigma), whether sites are on the hanging wall, whether the event is an aftershock, and whether V~s~30 is measured or inferred/estimated.
+*(note that not all the above are used by each NGA model)* The columns that follow represent the mean or natural-log standard deviation for various spectral periods, [SA]((#spectral-acceleration-sa)) (g), plus [PGA]((#peak-ground-acceleration-pga)) (g) and [PGV]((#peak-ground-velocity-pgv)) (cm/s). There are 30 separate files for testing: different NGA models, different focal mechanisms, mean versus standard deviation (sigma), whether sites are on the hanging wall, whether the event is an aftershock, and whether V~s~30 is measured or inferred/estimated.
 
 ## Probabilistic Earthquake Source
 *[(top)](#table-of-contents)*
@@ -537,7 +537,7 @@ In seismic hazard analysis, the **Shear Wave Velocity** at a [Site](#site) is of
 
 
 
-The average shear-wave velocity between 0 and 30-meters depth. Some [Attenuation Relationships](#attenuation-relationships) require knowing whether a Vs30 value was *Measured* or *Inferred*. More information is available at the [USGS Global Vs30 Map Server](http://earthquake.usgs.gov/hazards/apps/vs30/) site
+The average shear-wave velocity between 0 and 30-meters depth. Some [Attenuation Relationships](#attenuation-relationship) require knowing whether a Vs30 value was *Measured* or *Inferred*. More information is available at the [USGS Global Vs30 Map Server](http://earthquake.usgs.gov/hazards/apps/vs30/) site
 ### Depth 1.0 km/sec
 
 
@@ -601,7 +601,7 @@ Truncation of both upper and lower sides of distribution.\
 
 
 
-The geometry of a **Simple Fault**, the most common fault type used in OpenSHA, is described by the fault's **Trace**, **Average Dip** and **Upper** and **Lower Seismogenic Depths**. This is the minimum information required to define surfaces on which slip associated with earthquakes occurs. Simple Faults may be [gridded](#gridded) according to different algorithms (e.g. see the [Frankel](#frankel) and [Stirling Fault Surface](#stirling-fault-surface) definitions).
+The geometry of a **Simple Fault**, the most common fault type used in OpenSHA, is described by the fault's **Trace**, **Average Dip** and **Upper** and **Lower Seismogenic Depths**. This is the minimum information required to define surfaces on which slip associated with earthquakes occurs. Simple Faults may be [gridded](#gridded-surface) according to different algorithms (e.g. see the [Frankel](#frankel-fault-surface) and [Stirling Fault Surface](#stirling-fault-surface) definitions).
 
 ### Fault Trace
 
