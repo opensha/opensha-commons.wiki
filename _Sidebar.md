@@ -7,7 +7,7 @@
   * **[Glossary](Glossary)**
   * **[Publications](Publications)**
 * **[For Developers](Developers)**
-* About
+* **About**
   * **[Goals](Goals)**
   * **[Sponsors](Sponsors)**
   * **[Contributors](Contributors)**
