@@ -13,15 +13,16 @@ THIS SOFTWARE AVAILABLE ON THE SITE OPENSHA.ORG IS PROVIDED "AS IS" AND ANY EXPR
 
 Without limiting the foregoing, OpenSHA.org and USC make no warranty that:
 
-the software will meet your requirements.
-the software will be uninterrupted, timely, secure or error-free.
-the results that may be obtained from the use of the software will be effective, accurate or reliable.
-the quality of the software will meet your expectations.
-any errors in the software obtained from the OpenSHA.org web site will be corrected.
+1. the software will meet your requirements.
+2. the software will be uninterrupted, timely, secure or error-free.
+3. the results that may be obtained from the use of the software will be effective, accurate or reliable.
+4. the quality of the software will meet your expectations.
+5. any errors in the software obtained from the OpenSHA.org web site will be corrected.
+
 Software and its documentation made available on the OpenSHA.org web site:
 
-could include technical or other mistakes, inaccuracies or typographical errors. OpenSHA contributors may make changes to the software or documentation made available on its web site.
-may be out of date and OpenSHA.org, its contributors, and USC make no commitment to update such materials.
+6. could include technical or other mistakes, inaccuracies or typographical errors. OpenSHA contributors may make changes to the software or documentation made available on its web site.
+7. may be out of date and OpenSHA.org, its contributors, and USC make no commitment to update such materials.
 OpenSHA.org, its contributors, and USC assume no responsibility for errors or ommissions in the software or documentation available from the OpenSHA.org web site.
 
 In no event shall OpenSHA.org, it's contributors, or USC be liable to you or any third parties for any special, punitive, incidental, indirect or consequential damages of any kind, or any damages whatsoever, including, without limitation, those resulting from loss of use, data or profits, whether or not OpenSHA.org, its contributors, or USC has been advised of the possibility of such damages, and on any theory of liability, arising out of or in connection with the use of this software.
