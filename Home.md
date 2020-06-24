@@ -17,3 +17,12 @@ Like many open-source projects (see [license](License)), OpenSHA is a [work in p
 Although primarily focused on California at inception, OpenSHA is now seeing broader, national use via incorporation in the National Sesmic Hazard Mapping (NSHMP) at the USGS, and it is receiving global exposure via the GEM project.
 
 Much of the development of OpenSHA would not have been possible without dedicated financial support of various [sponsors](Sponsors).
+
+#### Contact Us
+
+Please let us know if you encounter any problems with this website, have suggestions for improving it, or would like to suggest or contribute additional content (e.g. tutorials, publications). You can reach the primary developers via e-mail at:
+
+* Ned Field: field `at` usgs `dot` gov
+* Kevin Milner: kmilner `at` usc `dot` edu
+
+If you are having technical issues with software or have questions specifically relating to the OpenSHA codebase, please see the [developer resources page](Developers). If you encounter an issue with our applications, submit a [ticket here](https://github.com/opensha/opensha-apps/issues).
