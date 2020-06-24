@@ -143,8 +143,6 @@ In OpenSHA, an **Earthquake Rupture** refers to an event that generates seismic 
 -   [Rupture Surface](#rupture-surface)
 -   Hypocenter (optional)
 
-\
-
 
 ### Hypocenter
 
@@ -224,9 +222,7 @@ A **Frankel Fault Surface** is one representation of a [Gridded Surface](#gridde
 
 
 
-To facilitate modeling larger earthquakes of various sizes, OpenSHA treats fault and rupture surfaces as gridded surfaces. Gridding makes it easier to both represent arbitrary degrees of surface complexity, and to reference a subset of a larger surface (e.g., for when an [Earthquake Rupture](#earthquake-rupture) occurs on only part of a fault). Depending on the type of [Fault](#fault) being gridded, OpenSHA can accomodate evenly discretized grids (e.g. the fault surface definitions of [Frankel](#frankel-fault-surface) and [Stirling](#stirling-fault-surface)) or approximately uniformely spaced grids (e.g., for subduction zones).\
-\
-\
+To facilitate modeling larger earthquakes of various sizes, OpenSHA treats fault and rupture surfaces as gridded surfaces. Gridding makes it easier to both represent arbitrary degrees of surface complexity, and to reference a subset of a larger surface (e.g., for when an [Earthquake Rupture](#earthquake-rupture) occurs on only part of a fault). Depending on the type of [Fault](#fault) being gridded, OpenSHA can accomodate evenly discretized grids (e.g. the fault surface definitions of [Frankel](#frankel-fault-surface) and [Stirling](#stirling-fault-surface)) or approximately uniformely spaced grids (e.g., for subduction zones).
 
 
 ## Ground Motion Prediction Equation (GMPE)
@@ -244,7 +240,7 @@ For a dipping fault, the **Hanging Wall** is the block positioned over the fault
 
 
 
-\
+
 More information related to faults can be found in the [Rupture Surface](#rupture-surface) and [Strike Dip, & Rake](#strike-dip--rake-focal-mechanism) glossary entries.
 
 ## Hazard Data
@@ -384,7 +380,7 @@ One can learn more about these using the [*Magnitude-Frequency Distribution Plot
 
 A magnitude-scaling relationship gives mean Magnitude as a function of rupture *area* or *length* (or visa versa), where *length* and *area* are given in units of km and km-sq, respectively. **Currenly Implemented Magnitude-Area Relationships:**
 
--   Wells and Coppersmith (1994, *Bull. Seism. Soc. Am.*):\
+-   Wells and Coppersmith (1994, *Bull. Seism. Soc. Am.*):
     -   **Mag = 4.07+0.98\*log(*Area*)** (all rupture types)
     -   **Mag = 3.98+1.02\*log(*Area*)** (strike slip rupture)
     -   **Mag = 4.33+0.90\*log(*Area*)** (reverse or thrust rupture)
@@ -420,8 +416,6 @@ A magnitude-scaling relationship gives mean Magnitude as a function of rupture *
     -   **Length = 10\^(-2.01+0.50\**Mag*)** (normal rupture)
     -   Uncertainty on *Mag* is 0.28, 0.28, 0.28, and 0.34 for all, strike slip, reverse, and normal ruptures, respectively.
     -   Uncertainty on log(*Length*) is 0.22, 0.23, 0.20, and 0.21 for all, strike slip, reverse, and normal ruptures, respectively.
-
-    \
 
 
 ## NGA Models
@@ -586,9 +580,7 @@ Truncation of upper side of distribution only.
 
 
 
-Truncation of both upper and lower sides of distribution.\
-\
-\
+Truncation of both upper and lower sides of distribution.
 
 
 ## Simple Fault
@@ -718,15 +710,15 @@ See also the [Wikipedia](http://en.wikipedia.org/wiki/Strike_and_dip) and USGS e
 *[(top)](#table-of-contents)*
 
 This is the site-type classification scheme developed by Wills et al. (2000, *Bull. Seism. Soc. Am.*, vol. 90, p. 187-208). The categories and their **[Vs30](#vs30)** equivalents are:
-  Site Class   [Vs30](#vs30) range (m/sec)
-  ------------ -------------------------------------------------------
-  B            &gt;760
-  BC           555-1000
-  C            360-760
-  CD           270-555
-  D            180-360
-  DE           90-270
-  E            &lt;180
+|  Site Class  | [Vs30](#vs30) range (m/sec) |
+|  ------------ | ------------------------------------------------------- |
+|  B           | &gt;760 |
+|  BC         |  555-1000 |
+|  C           | 360-760 |
+|  CD        |   270-555 |
+|  D           | 180-360 |
+|  DE          | 90-270 |
+|  E           | &lt;180 |
 
 
 
