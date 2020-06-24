@@ -43,7 +43,7 @@ An **Attenuation Relationship** is a type of [Intensity Measure Relationship (IM
 
 These parameters are obtained or computed from a given [Earthquake Rupture](#earthquake-rupture) and include:
 
--   [Magnitude(M~W~)](http://en.wikipedia.org/wiki/Moment_magnitude_scale)
+-   [Magnitude(M<sub>W</sub>)](http://en.wikipedia.org/wiki/Moment_magnitude_scale)
 -   Average [Rake](#rake)
 -   Average [Dip](#dip)
 -   [Rupture Top Depth](#rupture-top-depth)
@@ -138,7 +138,7 @@ See entry on [Earthquake Rupture](#earthquake-rupture) for definition of terms: 
 
 In OpenSHA, an **Earthquake Rupture** refers to an event that generates seismic energy as a result of slip on a fault. For large and relatively well-studied events, a rupture may be represented as a portion of a fault that slips during the event. For smaller and less well-studied events, a rupture may be represented simply as a point source. An Earthquake Rupture is defined by a:
 
--   [Magnitude(M~W~)](http://en.wikipedia.org/wiki/Moment_magnitude_scale)
+-   [Magnitude(M<sub>W</sub>)](http://en.wikipedia.org/wiki/Moment_magnitude_scale)
 -   Average [Rake](#rake)
 -   [Rupture Surface](#rupture-surface)
 -   Hypocenter (optional)
@@ -451,10 +451,10 @@ To provide independent verification of OpenSHA's implementations of the NGA mode
 -   **Dip** - [Average Dip](#average-dip) of the rupture plane (degrees)
 -   **W** - [Down Dip Width](#down-dip-width) of rupture plane (km)
 -   **Ztor** - [Rupture Top Depth](#rupture-top-depth) (km)
--   **V~s~30** - [V~s~30](#vs30) (m/sec)
+-   **V<sub>s</sub>30** - [V<sub>s</sub>30](#vs30) (m/sec)
 -   **Zsed** - [Depth 1.0 km/sec](#depth-10-kmsec) or [Depth 2.5 km/sec](#depth-25-kmsec) depending on the model (km)
 
-*(note that not all the above are used by each NGA model)* The columns that follow represent the mean or natural-log standard deviation for various spectral periods, [SA]((#spectral-acceleration-sa)) (g), plus [PGA]((#peak-ground-acceleration-pga)) (g) and [PGV]((#peak-ground-velocity-pgv)) (cm/s). There are 30 separate files for testing: different NGA models, different focal mechanisms, mean versus standard deviation (sigma), whether sites are on the hanging wall, whether the event is an aftershock, and whether V~s~30 is measured or inferred/estimated.
+*(note that not all the above are used by each NGA model)* The columns that follow represent the mean or natural-log standard deviation for various spectral periods, [SA]((#spectral-acceleration-sa)) (g), plus [PGA]((#peak-ground-acceleration-pga)) (g) and [PGV]((#peak-ground-velocity-pgv)) (cm/s). There are 30 separate files for testing: different NGA models, different focal mechanisms, mean versus standard deviation (sigma), whether sites are on the hanging wall, whether the event is an aftershock, and whether V<sub>s</sub>30 is measured or inferred/estimated.
 
 ## Probabilistic Earthquake Source
 *[(top)](#table-of-contents)*
@@ -533,7 +533,7 @@ The largest value obtained from two perpendicular, horizontal components.
 
 In seismic hazard analysis, the **Shear Wave Velocity** at a [Site](#site) is of interest because it gives an indication of whether the expected shaking in response to an [Earthquake Rupture](#earthquake-rupture) may be higher. For instance, at a bedrock site (high shear-wave velocity) there will be little amplification of seismic waves, whereas in a sedimentary basin (low shear-wave velocity) one might expect intense amplification. There are several ways that shear-wave velocity data is incorporated into seismic hazard calculations:
 
-### V~s~30
+### V<sub>s</sub>30
 
 
 
@@ -631,7 +631,7 @@ A **Site** is any location where one is interested in knowing the seismic hazard
 
 
 
-See also [V~s~30](#vs30)
+See also [V<sub>s</sub>30](#vs30)
 
 
 
