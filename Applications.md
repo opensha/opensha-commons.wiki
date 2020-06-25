@@ -2,7 +2,9 @@ OpenSHA desktop applications are available [at the opensha-apps release page HER
 
 Please use the following citation when publishing results generated using OpenSHA:
 
-`Field, E.H., T.H. Jordan, and C.A. Cornell (2003), OpenSHA: A Developing Community-Modeling Environment for Seismic Hazard Analysis, Seismological Research Letters, 74, no. 4, p. 406-419.`
+```
+Field, E.H., T.H. Jordan, and C.A. Cornell (2003), OpenSHA: A Developing Community-Modeling Environment for Seismic Hazard Analysis, Seismological Research Letters, 74, no. 4, p. 406-419.
+```
 
 *Note that all applications are being continually developed and that the project provides [no guarantees](License) as to their serviceability.*
 
