@@ -1,4 +1,4 @@
-[![OpenSHA](resources/opensha_logo_small.png)](Home)
+<center>[![OpenSHA](resources/opensha_logo_small.png)](Home)</center>
 
 **Open**-Source **S**eismic **H**azard **A**nalysis (**OpenSHA**)
 
