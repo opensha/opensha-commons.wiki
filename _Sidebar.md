@@ -1,4 +1,4 @@
-### [OpenSHA](Home)
+[![OpenSHA](resources/opensha_logo.png)](Home)
 
 * **[Applications](Applications)**
 * **Documentation**
