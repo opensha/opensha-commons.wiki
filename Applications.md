@@ -12,7 +12,7 @@ If you encounter an issue with our applications, please submit a [ticket here](h
 
 ### Launching applications
 
-First download the jar file[s] of interest [from the latest release](https://github.com/opensha/opensha-apps/releases) (expand the 'assets' section to see a list of application jar viles). Some users may be able to launch them by simply double clicking on the jar file in a file browser. If this doesn't work, you will need to launch it in a terminal:
+First download the jar file[s] of interest [from the latest release](https://github.com/opensha/opensha-apps/releases) (expand the 'assets' section to see a list of application jar files). Some users may be able to launch them by simply double clicking on the jar file in a file browser. If this doesn't work, you will need to launch it in a terminal:
 
 `java -jar /path/to/jarFile.jar`
 
