@@ -1,5 +1,7 @@
 [![OpenSHA](resources/opensha_logo_small.png)](Home)
 
+**Open**-Source **S**eismic **H**azard **A**nalysis (**OpenSHA**)
+
 * **[Applications](Applications)**
 * **Documentation**
   * **[What is SHA?](Overview)**
@@ -11,5 +13,5 @@
   * **[Goals](Goals)**
   * **[Sponsors](Sponsors)**
   * **[Contributors](Contributors)**
-  * **[License-Disclaimer](License)**
+  * **[License&mdash;Disclaimer](License-Disclaimer)**
   * **[Contact](Home#contact-us)**
