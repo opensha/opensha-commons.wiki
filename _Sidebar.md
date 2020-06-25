@@ -1,4 +1,4 @@
-<p style="text-align:center;">[![OpenSHA](resources/opensha_logo_small.png)](Home)</p>
+[![OpenSHA](resources/opensha_logo_small.png)](Home)
 
 * **[Applications](Applications)**
 * **Documentation**
