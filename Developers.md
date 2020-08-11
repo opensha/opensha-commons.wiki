@@ -24,3 +24,7 @@ The 'releases' pages of the above repositories contain pre-built jar files which
 ### Bugs? Technical issues?
 
 You can submit a ticket on the 'Issues' page of each OpenSHA sub-project. For example, to submit a bug related to our applications, go [here](https://github.com/opensha/opensha-apps/issues).
+
+### Nightly Builds
+
+The latest nightly builds of OpenSHA applications and libray jar files can be downloaded [here](http://opensha.usc.edu/apps/opensha/nightlies/latest). These versions are less stable and may also include models which are under development in applications. Prior nightly builds can be found [here](http://opensha.usc.edu/apps/opensha/nightlies).
