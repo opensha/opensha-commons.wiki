@@ -19,7 +19,7 @@ OpenSHA is split into multiple projects with the following dependencies:
 | [dev](https://github.com/opensha/opensha-dev)        | apps       | Development sandbox for shared prototyping       |
 | [cybershake](https://github.com/opensha/opensha-cybershake) | dev       | CyberShake interface code and calculators        |
 
-The 'releases' pages of the above repositories contain pre-built jar files which can be referenced from external projects.
+The 'releases' pages of the above repositories (except 'dev' and 'cybershake') contain pre-built jar files which can be referenced from external projects.
 
 ### Bugs? Technical issues?
 
